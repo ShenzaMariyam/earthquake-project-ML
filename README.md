@@ -2,7 +2,7 @@
 # Earthquake Magnitude & Risk Estimator
 
 Machine Learning Final Project, Academic Year 2026
-Name: YOUR NAME | Course: Machine Learning | Instructor: SIR'S NAME
+Name: Shenza Mariyam | Course: Machine Learning | Instructor: Mohammad Haroon
 
 ## Description
 Estimates earthquake magnitude (regression) and risk level Low/Medium/High
