@@ -3,6 +3,7 @@
 
 Machine Learning Final Project, Academic Year 2026
 Name: Shenza Mariyam | Course: Machine Learning | Instructor: Mohammad Haroon
+Deployed Link:-https://earthquake-project-ml.streamlit.app/
 
 ## Description
 Estimates earthquake magnitude (regression) and risk level Low/Medium/High
